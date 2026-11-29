@@ -249,5 +249,7 @@ Staff: procedure-day updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
